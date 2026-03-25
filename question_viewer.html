@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Question Viewer</title>
+    <link rel="stylesheet" href="question_viewer.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>Question Viewer</h1>
+      <p>Browse extracted questions, figures, and tables from your PDF output.</p>
+    </header>
+
+    <main class="container">
+      <section class="toolbar" aria-label="Question filters">
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Search by question text or option text..."
+          autocomplete="off"
+        />
+        <label class="checkbox">
+          <input id="imagesOnly" type="checkbox" />
+          Show only questions with visuals
+        </label>
+        <span id="resultCount" class="count">Loading...</span>
+      </section>
+
+      <section id="questionsList" class="questions" aria-live="polite"></section>
+    </main>
+
+    <template id="questionTemplate">
+      <article class="question-card">
+        <div class="question-header">
+          <h2 class="question-title"></h2>
+          <p class="question-pages"></p>
+        </div>
+
+        <p class="question-text"></p>
+
+        <div class="options-block">
+          <h3>Options</h3>
+          <ul class="options-list"></ul>
+        </div>
+
+        <div class="images-block" hidden>
+          <h3>Visuals</h3>
+          <div class="images-grid"></div>
+        </div>
+      </article>
+    </template>
+
+    <script src="question_viewer.js" defer></script>
+  </body>
+</html>

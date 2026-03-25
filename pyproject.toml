@@ -1,0 +1,17 @@
+[project]
+name = "pdf-question-scraper"
+version = "0.1.0"
+description = "Scrape MCQ-style question PDFs into JSON with image extraction"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "pdfplumber>=0.11.0",
+  "pymupdf>=1.24.10",
+]
+
+[project.scripts]
+pdf-scrape = "pdf_question_scraper:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

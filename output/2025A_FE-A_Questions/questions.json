@@ -1,0 +1,2312 @@
+{
+  "source_pdf": "q/2025A_FE-A_Questions.pdf",
+  "total_pages": 26,
+  "question_pages_start": 4,
+  "questions_count": 60,
+  "questions": [
+    {
+      "number": 1,
+      "question": "In the single precision format of the “IEEE Standard for Binary Floating-Point Arithmetic” \n(IEEE 754), a 32-bit floating point number is represented as below: \n \nS: Sign (1 bit) \nE: Exponent (8 bits) \nF: Fraction (23 bits) \n \nIf 0 < E < 255, then the value of the number is (–1)S × 2 (E–127) × (1+F) \nwhere F represents the fractional part of the number, stored as a 23-bit binary sequence. This \nF is the sum of its weighted binary components: F=b1×2−1+b2×2−2+⋯+b23×2−23 , where b₁, \nb₂, …, b₂₃ are the binary digits of F. \n \nAccording to the IEEE-754 standard, which of the following is the decimal equivalent of the \n32-bit floating point number given below? \n \n01000001011000000000000000000000",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.1875"
+        },
+        {
+          "label": "B",
+          "text": "0.4375"
+        },
+        {
+          "label": "C",
+          "text": "6.0"
+        },
+        {
+          "label": "D",
+          "text": "14.0"
+        }
+      ],
+      "pages": [
+        4
+      ],
+      "images": [],
+      "tables": [
+        {
+          "path": "output/2025A_FE-A_Questions/images/q1_p4_table1.png",
+          "page": 4,
+          "bbox": [
+            94.500005,
+            117.42000999999999,
+            472.500005,
+            131.94000999999997
+          ],
+          "rows": 1,
+          "cols": 3,
+          "data": [
+            [
+              "S: Sign (1 bit)",
+              "E: Exponent (8 bits)",
+              "F: Fraction (23 bits)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "question": "Let n be a binary integer represented in two’s complement. Which of the following is the \noperation that results in the value 9 × n using only bit shifting and an addition or subtraction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Shift n 2 bits to the left, then add n to the result."
+        },
+        {
+          "label": "B",
+          "text": "Shift n 2 bits to the left, then subtract n from the result."
+        },
+        {
+          "label": "C",
+          "text": "Shift n 3 bits to the left, then add n to the result."
+        },
+        {
+          "label": "D",
+          "text": "Shift n 3 bits to the left, then subtract n from the result."
+        }
+      ],
+      "pages": [
+        4
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 3,
+      "question": "Three friends and 4 other people are randomly seated in 7 seats arranged in a row. What is \nthe probability that the 3 friends sit next to one another?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "1"
+        },
+        {
+          "label": "C",
+          "text": "1 d) \n1 \n168 \n42 \n35 \n7"
+        }
+      ],
+      "pages": [
+        4,
+        5
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 4,
+      "question": "For an automaton with input and output symbols {0, 1} and a state transition diagram shown \nbelow, which of the following is the output string for the input string 0011001110? Here, S1 \nrepresents the initial state, and the label x/y on each arc indicates that if x is an input, then y \nis the corresponding output at the state transition. \n \nS2\nS1\n0/0\n1/0\n0/0\n0/0\n1/1\n1/1\nS3",
+      "options": [
+        {
+          "label": "A",
+          "text": "0001000110"
+        },
+        {
+          "label": "B",
+          "text": "0001001110"
+        },
+        {
+          "label": "C",
+          "text": "0010001000"
+        },
+        {
+          "label": "D",
+          "text": "0011111110"
+        }
+      ],
+      "pages": [
+        5
+      ],
+      "images": [
+        "output/2025A_FE-A_Questions/images/q4_p5_fig2.png"
+      ],
+      "tables": []
+    },
+    {
+      "number": 5,
+      "question": "The table below shows the data in a list structure that has bidirectional pointers. In this table, \na new Employee G is to be inserted between Employee A and Employee K. Which of the \nfollowing contains only the pointers (among a through f) whose values change after the \ninsertion? \n \nTable \nAddress \nEmployeeName \nNextPointer \nPreviousPointer \n100 \nEmployee A \n300 \n 0 \n200 \nEmployee T \n 0 \n300 \n300 \nEmployee K \n200 \n100 \n \nTable after the addition \nAddress \nEmployeeName \nNextPointer \nPreviousPointer \n100 \nEmployee A \na \nb \n200 \nEmployee T \nc \nd \n300 \nEmployee K \ne \nf \n400 \nEmployee G \nx \ny",
+      "options": [
+        {
+          "label": "A",
+          "text": "a, b, e, f"
+        },
+        {
+          "label": "B",
+          "text": "a, e, f"
+        },
+        {
+          "label": "C",
+          "text": "a, f"
+        },
+        {
+          "label": "D",
+          "text": "b, e"
+        }
+      ],
+      "pages": [
+        5,
+        6
+      ],
+      "images": [],
+      "tables": [
+        {
+          "path": "output/2025A_FE-A_Questions/images/q5_p5_table1.png",
+          "page": 5,
+          "bbox": [
+            95.88000000000001,
+            465.420005,
+            426.47999000000004,
+            555.47999625
+          ],
+          "rows": 4,
+          "cols": 4,
+          "data": [
+            [
+              "Address",
+              "EmployeeName",
+              "NextPointer",
+              "PreviousPointer"
+            ],
+            [
+              "100",
+              "Employee A",
+              "300",
+              "0"
+            ],
+            [
+              "200",
+              "Employee T",
+              "0",
+              "300"
+            ],
+            [
+              "300",
+              "Employee K",
+              "200",
+              "100"
+            ]
+          ]
+        },
+        {
+          "path": "output/2025A_FE-A_Questions/images/q5_p5_table2.png",
+          "page": 5,
+          "bbox": [
+            95.88000000000001,
+            591.9599975000001,
+            426.47999000000004,
+            704.4600075000001
+          ],
+          "rows": 5,
+          "cols": 4,
+          "data": [
+            [
+              "Address",
+              "EmployeeName",
+              "NextPointer",
+              "PreviousPointer"
+            ],
+            [
+              "100",
+              "Employee A",
+              "a",
+              "b"
+            ],
+            [
+              "200",
+              "Employee T",
+              "c",
+              "d"
+            ],
+            [
+              "300",
+              "Employee K",
+              "e",
+              "f"
+            ],
+            [
+              "400",
+              "Employee G",
+              "x",
+              "y"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "question": "The flowchart shown below expresses an algorithm that determines the greatest common \ndivisor between two integers a and b. How many times is A passed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "4"
+        },
+        {
+          "label": "D",
+          "text": "8"
+        }
+      ],
+      "pages": [
+        6
+      ],
+      "images": [
+        "output/2025A_FE-A_Questions/images/q6_p6_fig2.png"
+      ],
+      "tables": []
+    },
+    {
+      "number": 7,
+      "question": "In object-oriented programming, which of the following is the concept that refers to a class \nthat defines a method with the same name and type signature as a method in its superclass?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hiding"
+        },
+        {
+          "label": "B",
+          "text": "Inheritance"
+        },
+        {
+          "label": "C",
+          "text": "Overloading"
+        },
+        {
+          "label": "D",
+          "text": "Overriding \n \n \nStart\na ← 56\nb ← 48\nr = 0\nEnd\nprint a\nr ← a mod b\na ← b\nb ← r\nYes\nNo\nA"
+        }
+      ],
+      "pages": [
+        6,
+        7
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 8,
+      "question": "There exists a main process and the two (2) interrupt processes A and B, as shown in the \ntable below. Multiplex interrupts are permitted. When interrupts A and B occur with the \ntiming shown in the diagram below, how many milliseconds (ms) can the main process use \nthe CPU during the time period between 0 ms and 5 ms? Here, the overhead from calling an \ninterrupt process and resuming from it can be ignored. \n \nInterrupt \nProcessing time (ms) \nInterrupt priority \nA \n0.5 \nHigh \nB \n1.5 \nLow \n \n0\n1\n2\n3\n4\n5\nOccurrence of interrupt A\nOccurrence of interrupt B\nTime (ms)\nindicates the timing of an interrupt.\nNote:",
+      "options": [
+        {
+          "label": "A",
+          "text": "2"
+        },
+        {
+          "label": "B",
+          "text": "2.5"
+        },
+        {
+          "label": "C",
+          "text": "3.5"
+        },
+        {
+          "label": "D",
+          "text": "5"
+        }
+      ],
+      "pages": [
+        7
+      ],
+      "images": [],
+      "tables": [
+        {
+          "path": "output/2025A_FE-A_Questions/images/q8_p7_table1.png",
+          "page": 7,
+          "bbox": [
+            120.420005,
+            173.46000500000005,
+            474.840005,
+            237.00000666666668
+          ],
+          "rows": 3,
+          "cols": 3,
+          "data": [
+            [
+              "Interrupt",
+              "Processing time (ms)",
+              "Interrupt priority"
+            ],
+            [
+              "A",
+              "0.5",
+              "High"
+            ],
+            [
+              "B",
+              "1.5",
+              "Low"
+            ]
+          ]
+        },
+        {
+          "path": "output/2025A_FE-A_Questions/images/q8_p7_table2.png",
+          "page": 7,
+          "bbox": [
+            224.29176470588234,
+            298.14,
+            437.05882352941177,
+            335.6347826086956
+          ],
+          "rows": 1,
+          "cols": 10,
+          "data": [
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "question": "When an HDD has the specifications shown in the table below, what is the average access \ntime for the HDD to transfer 16 kB of data in milliseconds (ms)? The average access time is \ncalculated as the sum of the average seek time, controller overhead, rotational latency, and \ntransfer time. Other overheads can be ignored. Here, 1 MB = 1,024 kB. \n \nAverage seek time \n5 ms \nRotation Speed \n6,000 RPM \nTransfer rate \n1 MB/s \nController overhead \n0.1 ms",
+      "options": [
+        {
+          "label": "A",
+          "text": "20.1"
+        },
+        {
+          "label": "B",
+          "text": "25.725 \nc \n30.725"
+        },
+        {
+          "label": "D",
+          "text": "74.1"
+        }
+      ],
+      "pages": [
+        7,
+        8
+      ],
+      "images": [
+        "output/2025A_FE-A_Questions/images/q9_p9_fig1.png",
+        "output/2025A_FE-A_Questions/images/q9_p13_fig1.png"
+      ],
+      "tables": [
+        {
+          "path": "output/2025A_FE-A_Questions/images/q9_p7_table3.png",
+          "page": 7,
+          "bbox": [
+            170.64,
+            561.479995,
+            424.620005,
+            660.84
+          ],
+          "rows": 4,
+          "cols": 2,
+          "data": [
+            [
+              "Average seek time",
+              "5 ms"
+            ],
+            [
+              "Rotation Speed",
+              "6,000 RPM"
+            ],
+            [
+              "Transfer rate",
+              "1 MB/s"
+            ],
+            [
+              "Controller overhead",
+              "0.1 ms"
+            ]
+          ]
+        },
+        {
+          "path": "output/2025A_FE-A_Questions/images/q9_p9_table1.png",
+          "page": 9,
+          "bbox": [
+            223.44,
+            317.5799850000001,
+            372.5142857142857,
+            407.52
+          ],
+          "rows": 5,
+          "cols": 2,
+          "data": [
+            [
+              "Device",
+              "Availability"
+            ],
+            [
+              "Server",
+              "a"
+            ],
+            [
+              "Client",
+              "b"
+            ],
+            [
+              "Printer",
+              "c"
+            ],
+            [
+              "LAN",
+              "1"
+            ]
+          ]
+        },
+        {
+          "path": "output/2025A_FE-A_Questions/images/q9_p13_table1.png",
+          "page": 13,
+          "bbox": [
+            197.565,
+            171.60000000000002,
+            225.06000000000003,
+            195.60000000000002
+          ],
+          "rows": 2,
+          "cols": 1,
+          "data": [
+            [
+              "PC1"
+            ],
+            [
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "question": "Which of the following is an appropriate description of a 3D printer’s function?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It detects the shape of three-dimensional objects and produces output of 3D data."
+        },
+        {
+          "label": "B",
+          "text": "It functions by pushing the pins of a high-temperature printing head onto heat-sensitive \npaper."
+        },
+        {
+          "label": "C",
+          "text": "It makes three-dimensional objects using methods such as fused filament fabrication."
+        },
+        {
+          "label": "D",
+          "text": "It projects computer graphics onto uneven three-dimensional objects such as buildings \nand furniture."
+        }
+      ],
+      "pages": [
+        8
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 11,
+      "question": "Which of the following is the most appropriate explanation of edge computing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Increasing the operability and expressiveness of web application software by performing \nscreen creation and data processing on the client side"
+        },
+        {
+          "label": "B",
+          "text": "Increasing the real-time nature of processing by performing primary processing of data \non a server or other such computer in a location close to the origin of data, such as a \nsensor that is attached to a user or a device"
+        },
+        {
+          "label": "C",
+          "text": "Increasing throughput with parallel processing by virtualizing and integrating several \nservers and PCs and creating a single high-performance computer"
+        },
+        {
+          "label": "D",
+          "text": "Starting up the required server only when data comes in, and freeing up resources by \nstopping the server as soon as the processing is finished"
+        }
+      ],
+      "pages": [
+        8,
+        9
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 12,
+      "question": "One (1) server, three (3) clients, and two (2) printers are connected via a LAN as shown \nin the figure below. This system prints data that is located on the server in response to \ninstructions from the clients. When the availability of each device is as shown in the table \nbelow, which of the following is the expression that represents the availability for the system? \nHere, the system is considered available if one (1) of the three (3) clients and one (1) of the \ntwo (2) printers are running. \n \nPrinter\nClient\nPrinter\nServer\nClient\nClient\n \n \nDevice \nAvailability \nServer \na \nClient \nb \nPrinter \nc \nLAN \n1",
+      "options": [
+        {
+          "label": "A",
+          "text": "ab3 c2"
+        },
+        {
+          "label": "B",
+          "text": "a (1−b3 ) (1−c2 )"
+        },
+        {
+          "label": "C",
+          "text": "a (1−b)3 (1−c)2"
+        },
+        {
+          "label": "D",
+          "text": "a (1−(1−b)3 ) (1−(1−c)2 )"
+        }
+      ],
+      "pages": [
+        9
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 13,
+      "question": "Five processes A, B, C, D and E arrive at almost the same time in the order of A, B, C, D \nand E. The processes have estimated running times of 10, 6, 2, 8, and 4 milliseconds, \nrespectively. Which of the following is the average process turnaround time with the First-\nCome-First-Served (FCFS) scheduling algorithm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "14"
+        },
+        {
+          "label": "B",
+          "text": "19.2"
+        },
+        {
+          "label": "C",
+          "text": "20"
+        },
+        {
+          "label": "D",
+          "text": "22"
+        }
+      ],
+      "pages": [
+        9,
+        10
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 14,
+      "question": "In indirect addressing of direct file organization, which of the following is an appropriate \nmethod for calculating the record address from a record key in the superposition addressing \nmethod, or folding and adding method? Here, the record key is 123456 in decimal. The total \nnumber of records is 1,000, and the closest prime number to 1,000 is 997. The decimal number \n123456 is equivalent to 361100 in octal.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Converting the record key into 361100 and using it as the address"
+        },
+        {
+          "label": "B",
+          "text": "Dividing the record key by 997 and using the remainder of 825 as the address"
+        },
+        {
+          "label": "C",
+          "text": "Splitting the record key into 123 and 456 and using their sum, 579, as the address"
+        },
+        {
+          "label": "D",
+          "text": "Using the record key 123456 as the address"
+        }
+      ],
+      "pages": [
+        10
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 15,
+      "question": "The page capacity of main memory is three pages, and the pages are referenced in the \norder {1, 2, 3, 2, 1, 4, 5}. Which of the following is the page that will be replaced from main \nmemory for the last page reference if LRU is used as the page replacement technique?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "pages": [
+        10
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 16,
+      "question": "Which of the following is equivalent to the logical circuit shown below?",
+      "options": [
+        {
+          "label": "A",
+          "text": "𝐴⋅𝐵"
+        },
+        {
+          "label": "B",
+          "text": "𝐴̅ ⋅𝐵"
+        },
+        {
+          "label": "C",
+          "text": "𝐴⋅𝐵ത"
+        },
+        {
+          "label": "D",
+          "text": "𝐴̅ ⋅𝐵ത"
+        }
+      ],
+      "pages": [
+        10
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 17,
+      "question": "Which of the following is a method used to improve the appearance of a jagged edge of \na slanted line so that it appears smooth on a screen, such as that of an LCD?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Anti-aliasing"
+        },
+        {
+          "label": "B",
+          "text": "Bump mapping"
+        },
+        {
+          "label": "C",
+          "text": "Shading"
+        },
+        {
+          "label": "D",
+          "text": "Texture mapping"
+        }
+      ],
+      "pages": [
+        10,
+        11
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 18,
+      "question": "Which of the following is the appropriate explanation of attributes in the relational \nmodel?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is possible to define attributes that have no name."
+        },
+        {
+          "label": "B",
+          "text": "The domains of definition for attributes within a relation must not overlap."
+        },
+        {
+          "label": "C",
+          "text": "The same name can be given to two (2) or more attributes in a relation."
+        },
+        {
+          "label": "D",
+          "text": "There is no meaning in the order of attributes within a relation, and the relation remains \nunchanged even if the order is changed."
+        }
+      ],
+      "pages": [
+        11
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 19,
+      "question": "When the functional dependencies shown below are satisfied, which of the following is \nthe transitive functional dependency that holds? Here, “A→B” indicates that B is functionally \ndependent on A, and “A→{B, C}” indicates that “A→B” and “A→C ” both hold. \n \n[Functional dependencies] \n{OrderCode, ProductCode} → {CustomerOrderQuantity, OrderAmount} \nOrderCode → {OrderDate, CustomerCode, OrderManagerCode} \nProductCode → {ProductName, SupplierCode, ProductSalePrice} \nSupplierCode → {SupplierName, SupplierAddress, SupplierManagerCode} \nCustomerCode → {CustomerName, CustomerAddress}",
+      "options": [
+        {
+          "label": "A",
+          "text": "OrderCode → CustomerCode → CustomerAddress"
+        },
+        {
+          "label": "B",
+          "text": "OrderCode → ProductCode → CustomerOrderQuantity"
+        },
+        {
+          "label": "C",
+          "text": "ProductCode → SupplierCode → ProductSalePrice"
+        },
+        {
+          "label": "D",
+          "text": "SupplierCode → SupplierManagerCode → SupplierAddress"
+        }
+      ],
+      "pages": [
+        11
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 20,
+      "question": "Which of the following is an appropriate description of distributed database?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Access to a database server is shared among a globally distributed userbase so that \neveryone can access the database."
+        },
+        {
+          "label": "B",
+          "text": "It is a database that is distributed to all interested researchers and other users worldwide \nso that everyone can benefit."
+        },
+        {
+          "label": "C",
+          "text": "It is a NoSQL database instead of a Relational Database Management System \n(RDBMS)."
+        },
+        {
+          "label": "D",
+          "text": "It stores different parts of a database in different locations, and its processing is \ndistributed across those parts."
+        }
+      ],
+      "pages": [
+        11,
+        12
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 21,
+      "question": "Which of the following is the clause that is inserted into blank A of the SQL statement in \norder to display the names of employees who work in the same department as any employee \nlocated in \"New York\"? \n \n \nEmployees (employee_id, employee_name, salary, department_id) \n \nDepartments (department_id, department_name, location) \n \n[SQL command] \n \nSELECT employee_name FROM Employees WHERE",
+      "options": [
+        {
+          "label": "A",
+          "text": "department_id IN (SELECT department_id FROM Departments WHERE location = \n'New York');"
+        },
+        {
+          "label": "B",
+          "text": "department_id NOT IN (SELECT department_id FROM Departments WHERE location \n= 'New York');"
+        },
+        {
+          "label": "C",
+          "text": "department_id IN (SELECT department_id FROM Employees WHERE location = \n'New York');"
+        },
+        {
+          "label": "D",
+          "text": "department_id = ALL (SELECT department_id FROM Employees WHERE location = \n'New York');"
+        }
+      ],
+      "pages": [
+        12
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 22,
+      "question": "In the context of transaction management, which of the following is a condition that the \nIsolation property ensures?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Data is written permanently after a transaction."
+        },
+        {
+          "label": "B",
+          "text": "Only valid data is written to the database."
+        },
+        {
+          "label": "C",
+          "text": "Transactions are either fully completed or revoked."
+        },
+        {
+          "label": "D",
+          "text": "Transactions are executed without affecting each other."
+        }
+      ],
+      "pages": [
+        12
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 23,
+      "question": "Which of the following is a mechanism used to prioritize traffic based on its importance \nand minimize network latency for network applications?",
+      "options": [
+        {
+          "label": "A",
+          "text": "AAA"
+        },
+        {
+          "label": "B",
+          "text": "PoE"
+        },
+        {
+          "label": "C",
+          "text": "QoS"
+        },
+        {
+          "label": "D",
+          "text": "RTP \n \n \n \nA"
+        }
+      ],
+      "pages": [
+        12,
+        13
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 24,
+      "question": "PC5 has been newly added to the network. It wants to send data to PC4 using SSH \nprotocol. It must resolve the MAC address of PC4 from its IP address before sending the data. \nWhich of the following is the destination MAC address that PC5 will use in ARP request?",
+      "options": [
+        {
+          "label": "A",
+          "text": "00:00:00:00:00:00"
+        },
+        {
+          "label": "B",
+          "text": "78:E1:00:3C:A1:8B"
+        },
+        {
+          "label": "C",
+          "text": "78:E1:00:3C:A1:9F"
+        },
+        {
+          "label": "D",
+          "text": "FF:FF:FF:FF:FF:FF"
+        }
+      ],
+      "pages": [
+        13
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 25,
+      "question": "Between LAN systems that are different from the transport layer upward in the OSI basic \nreference model, which of the following is a device that performs protocol conversion?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bridge"
+        },
+        {
+          "label": "B",
+          "text": "Gateway"
+        },
+        {
+          "label": "C",
+          "text": "Repeater"
+        },
+        {
+          "label": "D",
+          "text": "Router"
+        }
+      ],
+      "pages": [
+        13
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 26,
+      "question": "Which of the following is an Internet standard that extends the format of email header \nfields to handle not only text messages but also audio and image files?",
+      "options": [
+        {
+          "label": "A",
+          "text": "HTML"
+        },
+        {
+          "label": "B",
+          "text": "MHS"
+        },
+        {
+          "label": "C",
+          "text": "MIME"
+        },
+        {
+          "label": "D",
+          "text": "SMTP"
+        }
+      ],
+      "pages": [
+        13
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 27,
+      "question": "An attacker left a USB stick labeled “Next ITPEC exam questions and answers” that \ncontains malware in front of an office, expecting someone to plug it into a PC. Once plugged \nin, the attacker gains control of the PC. Which of the following types of attack is this?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Baiting"
+        },
+        {
+          "label": "B",
+          "text": "Identity theft"
+        },
+        {
+          "label": "C",
+          "text": "Phishing"
+        },
+        {
+          "label": "D",
+          "text": "Pretexting \n \n \n \n192.168.1.2\n78:E1:00:3C:A1:5D\n192.168.1.5 \n78:E1:00:3C:A1:6E \n192.168.1.7 \n78:E1:00:3C:A1:7A \n192.168.1.10 \n78:E1:00:3C:A1:8B \nNetwork \nSwitch \nPC1 \nPC3 \nPC2 \nPC4 \n192.168.1.11 \n78:E1:00:3C:A1:9F \nPC5"
+        }
+      ],
+      "pages": [
+        13,
+        14
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 28,
+      "question": "When X receives a message with a digital signature that uses public key cryptography \nfrom Y, which of the following is the key that X uses to verify that the message truly came \nfrom Y?",
+      "options": [
+        {
+          "label": "A",
+          "text": "X’s private key"
+        },
+        {
+          "label": "B",
+          "text": "X’s public key"
+        },
+        {
+          "label": "C",
+          "text": "Y’s private key"
+        },
+        {
+          "label": "D",
+          "text": "Y’s public key"
+        }
+      ],
+      "pages": [
+        14
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 29,
+      "question": "The IP address of server X that is owned by an attacker, is recorded on Company B’s \nDNS cache server as the IP address corresponding to the FQDN of Company A’s web server. \nAs a result, which of the following are the users that unintentionally connect to server X? \nHere, the employees of Company A and Company B use their own company’s DNS cache \nserver for name resolution.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Company A employees who try to connect to Company A’s web server"
+        },
+        {
+          "label": "B",
+          "text": "Company A employees who try to connect to Company B’s web server"
+        },
+        {
+          "label": "C",
+          "text": "Company B employees who try to connect to Company A’s web server"
+        },
+        {
+          "label": "D",
+          "text": "Company B employees who try to connect to Company B’s web server"
+        }
+      ],
+      "pages": [
+        14
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 30,
+      "question": "When a fraud occurs, all three (3) elements of the “fraud triangle” are believed to exist. \nWhich of the following is the appropriate explanation of an element of the “fraud triangle”?",
+      "options": [
+        {
+          "label": "A",
+          "text": "“Information and communication” refers to the identification, understanding, and \nprocessing of the required information, and its proper communication both within and \noutside the organization, and among the concerned persons."
+        },
+        {
+          "label": "B",
+          "text": "“Opportunity” refers to the existence of an environment, such as technologies like the \ninformation system, physical environment, organizational rules, etc., that makes fraud \npossible or easy to commit."
+        },
+        {
+          "label": "C",
+          "text": "“Pressure,” also known as incentive or motivation, refers to the selfish reasoning to \njustify committing fraud, such as interpreting things in a way that overcomes guilt or \nshifts blame."
+        },
+        {
+          "label": "D",
+          "text": "“Rationalization” refers to the feeling of being forced caused by unrealistic performance \ntargets."
+        }
+      ],
+      "pages": [
+        14,
+        15
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 31,
+      "question": "Which of the following is a function of an IDS?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It checks whether software products that are installed on a PC are the latest version."
+        },
+        {
+          "label": "B",
+          "text": "It collects the status of information security measures, such as the status of operations \nmanagement for an information system, and also obtains company information, then \nperforms a self-diagnosis on the status of activities for information security in an \norganization."
+        },
+        {
+          "label": "C",
+          "text": "It monitors a server or a network and notifies the administrator when it has detected an \nintrusion or infringement."
+        },
+        {
+          "label": "D",
+          "text": "It sends test data to a product that it examines and detects any vulnerability from the \nresponse or behavior of the product."
+        }
+      ],
+      "pages": [
+        15
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 32,
+      "question": "Which of the following is an appropriate description concerning the timing and purpose \nof port scanning when an attacker intrudes into a system?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is conducted at the post-processing stage in order to look for any evidence of attack \nthat may remain in the system log."
+        },
+        {
+          "label": "B",
+          "text": "It is conducted at the preliminary investigation stage in order to look for any service that \ncan be attacked."
+        },
+        {
+          "label": "C",
+          "text": "It is conducted at the privilege escalation stage in order to look for any account whose \nprivileges can be obtained."
+        },
+        {
+          "label": "D",
+          "text": "It is conducted at the unauthorized action stage in order to look for any user information \nthat may be beneficial to the attacker."
+        }
+      ],
+      "pages": [
+        15,
+        16
+      ],
+      "images": [
+        "output/2025A_FE-A_Questions/images/q32_p16_fig1.png"
+      ],
+      "tables": []
+    },
+    {
+      "number": 33,
+      "question": "In a system with the configuration and communication services shown in the figure below, \nwhich of the following is the most appropriate location for the installation of a WAF as a \ncountermeasure for a vulnerability in a web application? Here, the WAF has no function to \nencrypt or decrypt communications. \nFirewall\nHTTPS\nSSL accelerator\nWeb server\nDatabase server\nHTTPS\nHTTP\nService for accessing \nthe database\nA\nB\nC\nD\nPC\nInternet\nPC\nPC",
+      "options": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "pages": [
+        16
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 34,
+      "question": "Which of the following is an appropriate description of a UML use case diagram?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It shows the behavior during the object’s life cycle using finite state transitions."
+        },
+        {
+          "label": "B",
+          "text": "It shows the exchange of messages among objects and objects’ lifelines in a time series."
+        },
+        {
+          "label": "C",
+          "text": "It shows the flow from one activity to another activity in a system or business process."
+        },
+        {
+          "label": "D",
+          "text": "It shows the scenarios for how actors, i.e., external users or machines, interact with a \nsystem."
+        }
+      ],
+      "pages": [
+        16,
+        17
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 35,
+      "question": "In the development process, which of the following is an activity that should be \nperformed in software architecture design?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Analyzing the requirements in incremental steps by arranging them in the form of a chart"
+        },
+        {
+          "label": "B",
+          "text": "Describing the specifications so that the program is clarified on a line-by-line basis"
+        },
+        {
+          "label": "C",
+          "text": "Obtaining the opinion of the customer and deciding on the specifications"
+        },
+        {
+          "label": "D",
+          "text": "Transforming the requirements for the software items into a design that describes its top-\nlevel structure and identifies the software components"
+        }
+      ],
+      "pages": [
+        17
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 36,
+      "question": "Which of the following is an appropriate description concerning a state transition test in \na system integration test?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A method for black box tests that does not focus on a system’s internal state."
+        },
+        {
+          "label": "B",
+          "text": "A method that checks whether a system behaves according to the designed combinations \nof events and internal states."
+        },
+        {
+          "label": "C",
+          "text": "A method that is suitable for tests of calculations and processing systems whose internal \nstate does not change depending on the occurrence of an event."
+        },
+        {
+          "label": "D",
+          "text": "A method that uses a data flow diagram and a decision table to analyze the internal state \nof a system."
+        }
+      ],
+      "pages": [
+        17
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 37,
+      "question": "Which of the following is an appropriate description of an acceptance test?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is conducted by developers to verify response time and other performance items."
+        },
+        {
+          "label": "B",
+          "text": "It is conducted by testers to ensure that the interfaces and linkages between different \nsoftware parts work properly."
+        },
+        {
+          "label": "C",
+          "text": "It is conducted by the project manager to verify whether users’ functional requirements \nare met or not."
+        },
+        {
+          "label": "D",
+          "text": "It is conducted by users to confirm that the software is complete and meets the business \nneeds that prompted the software to be developed."
+        }
+      ],
+      "pages": [
+        17,
+        18
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 38,
+      "question": "What is the expected value in dollars for the correction cost of an application program in \nthe first year under the conditions shown below? \n \n[Conditions] \n(1) Program size: 2,000 k steps \n(2) Potential defective rate of program: 0.04 defects / k steps \n(3) Annual discovery rate of potential defects: 20% / year \n(4) Classification of discovered defects: \n–Major impact: 20% \n–Minor impact: 80% \n(5) Correction cost per defect \nDefects with major impact: 20,000 dollars \nDefects with minor impact: 5,000 dollars \n(6) In the first year, only defects with major impact are corrected",
+      "options": [
+        {
+          "label": "A",
+          "text": "64,000"
+        },
+        {
+          "label": "B",
+          "text": "128,000"
+        },
+        {
+          "label": "C",
+          "text": "160,000"
+        },
+        {
+          "label": "D",
+          "text": "640,000"
+        }
+      ],
+      "pages": [
+        18
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 39,
+      "question": "Which of the following is refactoring in software development activities?",
+      "options": [
+        {
+          "label": "A",
+          "text": "In order to improve the maintainability of a program, its internal structure is modified \nwithout any change to the external specifications."
+        },
+        {
+          "label": "B",
+          "text": "In order to improve the quality of a program, two programmers cooperate to perform the \ncoding of a single program."
+        },
+        {
+          "label": "C",
+          "text": "In order to obtain feedback from users, the prototype of a program to be provided is \ncreated at an early stage."
+        },
+        {
+          "label": "D",
+          "text": "In order to promptly develop a program to be operated, test cases are set in advance, and \nthe program is then coded."
+        }
+      ],
+      "pages": [
+        18,
+        19
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 40,
+      "question": "Which of the following is an appropriate explanation of comprehensive patent cross-\nlicensing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "An agreement to share the necessary costs for patent registration is concluded."
+        },
+        {
+          "label": "B",
+          "text": "The source code is published free of charge on the Internet or other places, and anyone \nmay improve and redistribute the software."
+        },
+        {
+          "label": "C",
+          "text": "The use of patent rights is mutually licensed among companies in the specified fields of \ntechnology or products."
+        },
+        {
+          "label": "D",
+          "text": "To ensure that a company’s patent rights are not violated, the right to stop a \ncounterpart’s manufacturing is exercised."
+        }
+      ],
+      "pages": [
+        19
+      ],
+      "images": [
+        "output/2025A_FE-A_Questions/images/q40_p19_fig2.png"
+      ],
+      "tables": []
+    },
+    {
+      "number": 41,
+      "question": "Eight (8) activities and milestones of a project are shown in the arrow diagram below. \nWhich of the following is the critical path of this project?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A, C, E, H"
+        },
+        {
+          "label": "B",
+          "text": "A, C, F, G"
+        },
+        {
+          "label": "C",
+          "text": "B, E, H"
+        },
+        {
+          "label": "D",
+          "text": "B, F, G"
+        }
+      ],
+      "pages": [
+        19
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 42,
+      "question": "Based on the requirements gathered, the cost of a software project under normal \nconditions is estimated at $70,000. In case of smooth project implementation, some activities \nare not required and the estimated cost is reduced to $50,000; however, in the worst-case \nscenario, additional tasks are required and the cost increases to $120,000. What is the \nexpected cost of the project (in dollars) that is calculated by using the three-point estimate in \nthe beta distribution, also known as PERT?",
+      "options": [
+        {
+          "label": "A",
+          "text": "70,000"
+        },
+        {
+          "label": "B",
+          "text": "75,000"
+        },
+        {
+          "label": "C",
+          "text": "80,000"
+        },
+        {
+          "label": "D",
+          "text": "85,000 \n \n \nE \n15 \nC 15 \nD \n10 \nA \n15 \nB \n10 \nG \n5 \nF \n15 \nH \n10 \nDummy \nLegend: \nActivity name \nNumber of days \nrequired"
+        }
+      ],
+      "pages": [
+        19,
+        20
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 43,
+      "question": "IT services are provided under the conditions in the SLA shown below. What is the \nmaximum number of hours of downtime in a month that can satisfy the SLA? \n \n[Conditions in the SLA] \n‐Number of business days per month: 30 \n‐Service hours: 7 AM to 11 PM on business days \n‐Agreed availability: 99% or more \n‐Maintenance time can be ignored.",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.2"
+        },
+        {
+          "label": "B",
+          "text": "3.0"
+        },
+        {
+          "label": "C",
+          "text": "4.8"
+        },
+        {
+          "label": "D",
+          "text": "7.2"
+        }
+      ],
+      "pages": [
+        20
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 44,
+      "question": "Which of the following is an appropriate description of the relationship between a record \nof an incident and a record of a problem in IT service management?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A cross-reference to the incident that triggered the problem is included in the record of \nthe problem."
+        },
+        {
+          "label": "B",
+          "text": "If known errors have been identified at the time of ending the record of the problem, the \nrecord of the incident that triggered the record of the problem is deleted."
+        },
+        {
+          "label": "C",
+          "text": "One (1) problem record is always associated with one (1) incident record."
+        },
+        {
+          "label": "D",
+          "text": "Problems are classified and recorded by a different criterion from the classification of \nincidents."
+        }
+      ],
+      "pages": [
+        20
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 45,
+      "question": "In the system design phase, when an audit is performed on the control to reduce the risk \nof user requirements not being met, which of the following is a point to be checked?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Whether programming is performed in accordance with the specified conventions and \nstandards"
+        },
+        {
+          "label": "B",
+          "text": "Whether the program specifications are created on the basis of the system design \ndocuments"
+        },
+        {
+          "label": "C",
+          "text": "Whether the test plan is created on the basis of the system test requirements, and the \nmanager’s approval of the system operations department is obtained"
+        },
+        {
+          "label": "D",
+          "text": "Whether the user department participates in the review of the system design documents"
+        }
+      ],
+      "pages": [
+        20,
+        21
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 46,
+      "question": "Which of the following is an appropriate feasibility evaluation when checking whether \nthe lifetime benefits of the proposed information system are greater than its lifetime costs?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Economic feasibility"
+        },
+        {
+          "label": "B",
+          "text": "Operational feasibility"
+        },
+        {
+          "label": "C",
+          "text": "Scheduling feasibility"
+        },
+        {
+          "label": "D",
+          "text": "Technical feasibility"
+        }
+      ],
+      "pages": [
+        21
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 47,
+      "question": "Which of the following is a measure for the risk of a decline in the system maintenance \nand operation quality during the outsourcing of an IT service?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Clearly stating the detailed fee structure by service in the contract or other documents, \nin order to validate the service costs"
+        },
+        {
+          "label": "B",
+          "text": "Requesting a proposal for the human resource development plan of the company after \noutsourcing during the stage of subcontractor selection, and clearly stating it in the \ncontract or other documents"
+        },
+        {
+          "label": "C",
+          "text": "Securing human resources with capabilities to evaluate the appropriateness of service \ncosts for system maintenance and operation within the company"
+        },
+        {
+          "label": "D",
+          "text": "Using indexes that demonstrate the service quality in order to promote improvement \nactivities after agreeing on the desired level of quality with the subcontractor"
+        }
+      ],
+      "pages": [
+        21
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 48,
+      "question": "In a business scenario where marketing managers analyze customer interests and sales \npatterns, design promotional campaigns, and then send targeted emails to customers, which \nof the following is a modeling technique used to represent how information flows between \ninternal processes, data stores, and external entities?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Class Diagram"
+        },
+        {
+          "label": "B",
+          "text": "Data Flow Diagram (DFD)"
+        },
+        {
+          "label": "C",
+          "text": "Entity-Relationship Diagram (ERD)"
+        },
+        {
+          "label": "D",
+          "text": "Use Case Diagram"
+        }
+      ],
+      "pages": [
+        21,
+        22
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 49,
+      "question": "Which of the following is an explanation of benchmarking that is used for corporate \nmanagement?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It refers to a qualitative and quantitative understanding of a company’s own products, \nservices, and operations through comparison with those of competitors or advanced \ncompanies."
+        },
+        {
+          "label": "B",
+          "text": "It refers to drastically reforming the quality and structure of a company by redesigning \nits business processes from a customer viewpoint and by taking full advantage of \ninformation technology."
+        },
+        {
+          "label": "C",
+          "text": "It refers to the ability to plan and manage the allocation of company-wide management \nresources in an effective and integrated manner in order to improve management \nefficiency."
+        },
+        {
+          "label": "D",
+          "text": "It refers to the concentration of management resources on the unique skills and \ntechnologies of a company that can generate profit and that are superior to those of other \ncompanies."
+        }
+      ],
+      "pages": [
+        22
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 50,
+      "question": "Which of the following is an explanation of relationship marketing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is a marketing technique of setting a time limit for a short period, ranging from a few \nhours to a few days, and selling products on the Internet only during that period."
+        },
+        {
+          "label": "B",
+          "text": "It is a marketing technique of using the GPS function of a smartphone to send \nadvertisements from stores near the current location."
+        },
+        {
+          "label": "C",
+          "text": "It is a marketing technique that aims at a diversified approach to consumers by using \nseveral media such as television, newspapers, and magazines."
+        },
+        {
+          "label": "D",
+          "text": "It is a marketing technique that aims to acquire stable sales over a long period of time \nfrom each customer by maintaining a good connection with the customer. \n."
+        }
+      ],
+      "pages": [
+        22,
+        23
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 51,
+      "question": "Which of the following is an explanation of ERP?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is a method or concept by which wholesalers and manufacturers expand their business \ntransactions with retail stores by supporting the business activities of retail stores."
+        },
+        {
+          "label": "B",
+          "text": "It is a method or concept for performing business transactions with consumers or \nbetween companies through the use of electronic networks such as the Internet."
+        },
+        {
+          "label": "C",
+          "text": "It is a method or concept that aims to drastically increase sales, profit, and customer \nsatisfaction by improving the efficiency and quality of sales through the use of IT in \nsales activities."
+        },
+        {
+          "label": "D",
+          "text": "It is a method or concept that aims to improve management efficiency by planning and \ncontrolling the management resources of an entire company in an effective and \ncomprehensive manner."
+        }
+      ],
+      "pages": [
+        23
+      ],
+      "images": [
+        "output/2025A_FE-A_Questions/images/q51_p25_fig1.png"
+      ],
+      "tables": [
+        {
+          "path": "output/2025A_FE-A_Questions/images/q51_p23_table1.png",
+          "page": 23,
+          "bbox": [
+            152.57999999999998,
+            605.58,
+            442.739985,
+            699.3000000000001
+          ],
+          "rows": 5,
+          "cols": 2,
+          "data": [
+            [
+              "Basic element",
+              "Example of device and service"
+            ],
+            [
+              "Data collection",
+              "A"
+            ],
+            [
+              "Data transmission",
+              "B"
+            ],
+            [
+              "Data analysis",
+              "C"
+            ],
+            [
+              "Data utilization",
+              "D"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "question": "Which of the following is the appropriate description of process innovation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Development of an innovative new product on the basis of an original and high \ntechnology"
+        },
+        {
+          "label": "B",
+          "text": "Development of innovative manufacturing procedures that improve the quality of a \nproduct"
+        },
+        {
+          "label": "C",
+          "text": "Outsourcing manufacturing to another company that has a semiconductor manufacturing \nprocess"
+        },
+        {
+          "label": "D",
+          "text": "Wide adoption after passing the competition, resulting in the establishment of a de facto \nstandard"
+        }
+      ],
+      "pages": [
+        23
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 53,
+      "question": "Basic elements and examples of devices and services when the IoT is used in a factory’s \nequipment maintenance tasks are compiled as shown below. When a) through d) correspond \nto one of A through D, which of the following corresponds to A? \n \nBasic element \nExample of device and service \nData collection \nA \nData transmission \nB \nData analysis \nC \nData utilization \nD",
+      "options": [
+        {
+          "label": "A",
+          "text": "Abnormal value judgment tool"
+        },
+        {
+          "label": "B",
+          "text": "Display for work instructions"
+        },
+        {
+          "label": "C",
+          "text": "Temperature sensor for equipment"
+        },
+        {
+          "label": "D",
+          "text": "Wireless communication within the factory"
+        }
+      ],
+      "pages": [
+        23,
+        24
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 54,
+      "question": "Which of the following is a characteristic of an IC tag (RFID)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It handles a large amount of information, so it uses an external storage device for storing \ninformation."
+        },
+        {
+          "label": "B",
+          "text": "It is stain-resistant, and recorded information can be read from the outside of the \npackage."
+        },
+        {
+          "label": "C",
+          "text": "It is used by inserting the tag into a dedicated magnetic reader."
+        },
+        {
+          "label": "D",
+          "text": "It uses GPS to display location information or attribute information about the current \nlocation."
+        }
+      ],
+      "pages": [
+        24
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 55,
+      "question": "Which of the following is an explanation of a sharing economy?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is a concept by which efficient management and operation of renewable energy and \nurban infrastructure are performed by using IT, which improves the quality of people’s \nlives and achieves sustainable economic growth."
+        },
+        {
+          "label": "B",
+          "text": "It is a concept by which the productivity of an entire economy increases through the use \nof IT, eliminating the supply and demand gap via SCM progress, which leads to \nsustainable inflation-free growth."
+        },
+        {
+          "label": "C",
+          "text": "It is a mechanism by which over-the-counter and Internet sales are integrated to combine \nthe benefits of both and expand overall sales."
+        },
+        {
+          "label": "D",
+          "text": "It is a mechanism, mainly between individuals, that uses the community function or \nother functions of social media to share, lend, or borrow unused assets owned by \nindividuals."
+        }
+      ],
+      "pages": [
+        24
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 56,
+      "question": "Which of the following is an example of Green IT?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Development of a powerful in-house data center"
+        },
+        {
+          "label": "B",
+          "text": "Development of efficient in-house software"
+        },
+        {
+          "label": "C",
+          "text": "Using a desktop PC instead of a thin client laptop"
+        },
+        {
+          "label": "D",
+          "text": "Using web conferencing instead of traveling to meetings"
+        }
+      ],
+      "pages": [
+        24,
+        25
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 57,
+      "question": "Which of the following is a major role of a CIO?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The CIO creates a plan to optimize the effect of investment on information resources \nacross the company to support business strategy when a computerization strategy is \nestablished."
+        },
+        {
+          "label": "B",
+          "text": "The CIO gives advice to the information system department by auditing whether the \ninformation system functions properly in corporate activities."
+        },
+        {
+          "label": "C",
+          "text": "The CIO receives queries about the information system, reports on the problems, and \ngives specific instructions to the department in charge to ensure optimal management of \nthe company-wide information system."
+        },
+        {
+          "label": "D",
+          "text": "The CIO understands the status of information system development and operation and \nprovides specific instructions on improvements to ensure that the company-wide \ninformation system functions optimally."
+        }
+      ],
+      "pages": [
+        25
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 58,
+      "question": "The horizontal and vertical axes of an Operating Characteristic (OC) curve in quality \nmanagement generally represent the percent defective of a lot and the success rate of a lot, \nrespectively. Samples of size n are extracted from a lot of size N. When the number of \ndefective samples is less than or equal to the pass quantity C, the lot is considered to have \npassed; otherwise, it is considered to have failed. \nWhich of the following is a diagram that shows the trend of change in the OC curve when \nN and n are fixed and C takes the values 0, 1, and 2?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0\nC=0\nC=1\nC=2\nC=0\nC=1\nC=2"
+        },
+        {
+          "label": "B",
+          "text": "0\nC=2\nC=1\nC=0\nC=2\nC=1\nC=0"
+        },
+        {
+          "label": "C",
+          "text": "0\nC=2\nC=1\nC=0\nC=2\nC=1\nC=0"
+        },
+        {
+          "label": "D",
+          "text": "0\nC=0\nC=1\nC=2\nC=0\nC=1\nC=2"
+        }
+      ],
+      "pages": [
+        25,
+        26
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 59,
+      "question": "Which of the following is a financial statement that represents the assets, liabilities, and \nnet assets of a company at a certain point in time and indicates the financial situation of the \ncompany?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Balance sheet"
+        },
+        {
+          "label": "B",
+          "text": "Income statement"
+        },
+        {
+          "label": "C",
+          "text": "Statement of Cash Flows"
+        },
+        {
+          "label": "D",
+          "text": "Statement of Changes in Equity"
+        }
+      ],
+      "pages": [
+        26
+      ],
+      "images": [],
+      "tables": []
+    },
+    {
+      "number": 60,
+      "question": "For a shrink-wrap license, which of the following is the point in time when a software \nlicense agreement is concluded?",
+      "options": [
+        {
+          "label": "A",
+          "text": "At the time the purchased software is paid for"
+        },
+        {
+          "label": "B",
+          "text": "At the time the CD-ROM containing the software is received"
+        },
+        {
+          "label": "C",
+          "text": "At the time the DVD-ROM package containing the software is opened"
+        },
+        {
+          "label": "D",
+          "text": "At the time the software is installed on a PC"
+        }
+      ],
+      "pages": [
+        26
+      ],
+      "images": [],
+      "tables": []
+    }
+  ],
+  "images": [
+    {
+      "type": "table",
+      "page": 4,
+      "question_number": 1,
+      "path": "output/2025A_FE-A_Questions/images/q1_p4_table1.png",
+      "bbox": [
+        94.500005,
+        117.42000999999999,
+        472.500005,
+        131.94000999999997
+      ],
+      "rows": 1,
+      "cols": 3,
+      "data": [
+        [
+          "S: Sign (1 bit)",
+          "E: Exponent (8 bits)",
+          "F: Fraction (23 bits)"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "page": 5,
+      "question_number": 5,
+      "path": "output/2025A_FE-A_Questions/images/q5_p5_table1.png",
+      "bbox": [
+        95.88000000000001,
+        465.420005,
+        426.47999000000004,
+        555.47999625
+      ],
+      "rows": 4,
+      "cols": 4,
+      "data": [
+        [
+          "Address",
+          "EmployeeName",
+          "NextPointer",
+          "PreviousPointer"
+        ],
+        [
+          "100",
+          "Employee A",
+          "300",
+          "0"
+        ],
+        [
+          "200",
+          "Employee T",
+          "0",
+          "300"
+        ],
+        [
+          "300",
+          "Employee K",
+          "200",
+          "100"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "page": 5,
+      "question_number": 5,
+      "path": "output/2025A_FE-A_Questions/images/q5_p5_table2.png",
+      "bbox": [
+        95.88000000000001,
+        591.9599975000001,
+        426.47999000000004,
+        704.4600075000001
+      ],
+      "rows": 5,
+      "cols": 4,
+      "data": [
+        [
+          "Address",
+          "EmployeeName",
+          "NextPointer",
+          "PreviousPointer"
+        ],
+        [
+          "100",
+          "Employee A",
+          "a",
+          "b"
+        ],
+        [
+          "200",
+          "Employee T",
+          "c",
+          "d"
+        ],
+        [
+          "300",
+          "Employee K",
+          "e",
+          "f"
+        ],
+        [
+          "400",
+          "Employee G",
+          "x",
+          "y"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "page": 7,
+      "question_number": 8,
+      "path": "output/2025A_FE-A_Questions/images/q8_p7_table1.png",
+      "bbox": [
+        120.420005,
+        173.46000500000005,
+        474.840005,
+        237.00000666666668
+      ],
+      "rows": 3,
+      "cols": 3,
+      "data": [
+        [
+          "Interrupt",
+          "Processing time (ms)",
+          "Interrupt priority"
+        ],
+        [
+          "A",
+          "0.5",
+          "High"
+        ],
+        [
+          "B",
+          "1.5",
+          "Low"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "page": 7,
+      "question_number": 8,
+      "path": "output/2025A_FE-A_Questions/images/q8_p7_table2.png",
+      "bbox": [
+        224.29176470588234,
+        298.14,
+        437.05882352941177,
+        335.6347826086956
+      ],
+      "rows": 1,
+      "cols": 10,
+      "data": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "page": 7,
+      "question_number": 9,
+      "path": "output/2025A_FE-A_Questions/images/q9_p7_table3.png",
+      "bbox": [
+        170.64,
+        561.479995,
+        424.620005,
+        660.84
+      ],
+      "rows": 4,
+      "cols": 2,
+      "data": [
+        [
+          "Average seek time",
+          "5 ms"
+        ],
+        [
+          "Rotation Speed",
+          "6,000 RPM"
+        ],
+        [
+          "Transfer rate",
+          "1 MB/s"
+        ],
+        [
+          "Controller overhead",
+          "0.1 ms"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "page": 9,
+      "question_number": 9,
+      "path": "output/2025A_FE-A_Questions/images/q9_p9_table1.png",
+      "bbox": [
+        223.44,
+        317.5799850000001,
+        372.5142857142857,
+        407.52
+      ],
+      "rows": 5,
+      "cols": 2,
+      "data": [
+        [
+          "Device",
+          "Availability"
+        ],
+        [
+          "Server",
+          "a"
+        ],
+        [
+          "Client",
+          "b"
+        ],
+        [
+          "Printer",
+          "c"
+        ],
+        [
+          "LAN",
+          "1"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "page": 13,
+      "question_number": 9,
+      "path": "output/2025A_FE-A_Questions/images/q9_p13_table1.png",
+      "bbox": [
+        197.565,
+        171.60000000000002,
+        225.06000000000003,
+        195.60000000000002
+      ],
+      "rows": 2,
+      "cols": 1,
+      "data": [
+        [
+          "PC1"
+        ],
+        [
+          ""
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "page": 23,
+      "question_number": 51,
+      "path": "output/2025A_FE-A_Questions/images/q51_p23_table1.png",
+      "bbox": [
+        152.57999999999998,
+        605.58,
+        442.739985,
+        699.3000000000001
+      ],
+      "rows": 5,
+      "cols": 2,
+      "data": [
+        [
+          "Basic element",
+          "Example of device and service"
+        ],
+        [
+          "Data collection",
+          "A"
+        ],
+        [
+          "Data transmission",
+          "B"
+        ],
+        [
+          "Data analysis",
+          "C"
+        ],
+        [
+          "Data utilization",
+          "D"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "page": 5,
+      "question_number": 4,
+      "path": "output/2025A_FE-A_Questions/images/q4_p5_fig2.png",
+      "bbox": [
+        198.5,
+        162.1743621826172,
+        397.7200012207031,
+        264.70001220703125
+      ]
+    },
+    {
+      "type": "image",
+      "page": 6,
+      "question_number": 6,
+      "path": "output/2025A_FE-A_Questions/images/q6_p6_fig2.png",
+      "bbox": [
+        163.22000122070312,
+        129.56582641601562,
+        309.3999938964844,
+        318.8806457519531
+      ]
+    },
+    {
+      "type": "image",
+      "page": 9,
+      "question_number": 9,
+      "path": "output/2025A_FE-A_Questions/images/q9_p9_fig1.png",
+      "bbox": [
+        65.21998596191406,
+        68.75968933105469,
+        533.265869140625,
+        333.611572265625
+      ]
+    },
+    {
+      "type": "image",
+      "page": 13,
+      "question_number": 9,
+      "path": "output/2025A_FE-A_Questions/images/q9_p13_fig1.png",
+      "bbox": [
+        75.44000244140625,
+        131.47998046875,
+        475.5999755859375,
+        295.5999755859375
+      ]
+    },
+    {
+      "type": "image",
+      "page": 16,
+      "question_number": 32,
+      "path": "output/2025A_FE-A_Questions/images/q32_p16_fig1.png",
+      "bbox": [
+        201.36102294921875,
+        151.70001220703125,
+        383.1400146484375,
+        428.803466796875
+      ]
+    },
+    {
+      "type": "image",
+      "page": 19,
+      "question_number": 40,
+      "path": "output/2025A_FE-A_Questions/images/q40_p19_fig2.png",
+      "bbox": [
+        83.54000091552734,
+        327.91998291015625,
+        492.8800048828125,
+        539.2000122070312
+      ]
+    },
+    {
+      "type": "image",
+      "page": 25,
+      "question_number": 51,
+      "path": "output/2025A_FE-A_Questions/images/q51_p25_fig1.png",
+      "bbox": [
+        65.22000122070312,
+        338.7596740722656,
+        533.1986083984375,
+        753.8046875
+      ]
+    }
+  ]
+}

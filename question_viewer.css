@@ -1,0 +1,230 @@
+:root {
+  --bg: #f4f1ea;
+  --surface: #fffaf0;
+  --surface-strong: #ffffff;
+  --ink: #1f1b16;
+  --muted: #6a6257;
+  --line: #d7c8af;
+  --accent: #a63d40;
+  --accent-soft: #f2d4b4;
+  --shadow: 0 10px 25px rgba(54, 42, 24, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 10% 10%, #f9ecd8 0%, transparent 40%),
+    radial-gradient(circle at 90% 20%, #f0dac0 0%, transparent 30%),
+    linear-gradient(180deg, #f6efe4 0%, #efe3d2 100%);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+}
+
+.hero {
+  padding: 2rem 1rem 1.2rem;
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  letter-spacing: 0.04em;
+}
+
+.hero p {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+}
+
+.container {
+  width: min(1100px, 95%);
+  margin: 0 auto 2.5rem;
+}
+
+.toolbar {
+  position: sticky;
+  top: 0.6rem;
+  z-index: 10;
+  display: flex;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  background: color-mix(in srgb, var(--surface-strong) 88%, #ffffff 12%);
+  backdrop-filter: blur(4px);
+}
+
+#searchInput {
+  flex: 1 1 320px;
+  min-width: 220px;
+  font-size: 1rem;
+  padding: 0.65rem 0.8rem;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  outline: none;
+}
+
+#searchInput:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(166, 61, 64, 0.15);
+}
+
+.checkbox {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  font-size: 0.95rem;
+}
+
+.count {
+  margin-left: auto;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+.questions {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.question-card {
+  padding: 1rem;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.question-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.4rem 0.8rem;
+  border-bottom: 1px dashed var(--line);
+  margin-bottom: 0.8rem;
+}
+
+.question-title {
+  margin: 0;
+  color: var(--accent);
+  font-size: 1.15rem;
+}
+
+.question-pages {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.question-text {
+  margin: 0.2rem 0 0.8rem;
+  white-space: pre-line;
+}
+
+.options-block h3,
+.images-block h3 {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+}
+
+.options-list {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.options-list li {
+  margin: 0.3rem 0;
+}
+
+.images-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 0.7rem;
+}
+
+.visual-item,
+.table-preview {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface-strong);
+  padding: 0.45rem;
+}
+
+.images-grid img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface-strong);
+  padding: 0.3rem;
+}
+
+.table-preview p {
+  margin: 0 0 0.35rem;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.table-preview details {
+  margin-top: 0.45rem;
+}
+
+.table-preview summary {
+  cursor: pointer;
+  font-size: 0.86rem;
+  color: var(--accent);
+  user-select: none;
+}
+
+.table-data {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.4rem;
+  font-size: 0.82rem;
+  table-layout: fixed;
+}
+
+.table-data th,
+.table-data td {
+  border: 1px solid var(--line);
+  padding: 0.28rem 0.32rem;
+  vertical-align: top;
+  word-break: break-word;
+}
+
+.table-data th {
+  background: color-mix(in srgb, var(--accent-soft) 45%, #ffffff 55%);
+}
+
+.empty-state {
+  padding: 1.2rem;
+  border-radius: 12px;
+  border: 1px dashed var(--line);
+  text-align: center;
+  color: var(--muted);
+  background: #fff9f2;
+}
+
+@media (max-width: 680px) {
+  .toolbar {
+    top: 0;
+    border-radius: 10px;
+  }
+
+  .count {
+    width: 100%;
+    margin-left: 0;
+  }
+}
